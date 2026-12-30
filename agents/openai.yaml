@@ -1,0 +1,4 @@
+interface:
+  display_name: InfraPilot
+  short_description: Plan infrastructure capacity and operational recovery
+  default_prompt: Use $infrapilot to plan right-sized infrastructure, capacity, observability, backups and operational recovery across deployment environments. Respond in my language.
